@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,6 +9,7 @@ description = "Use Prefetch to download HTML in Scrapy spiders"
 requires-python = ">=3.10"
 dependencies = ["Scrapy>=2.12,<3"]
 readme = "README.md"
+license = "MIT"
 
 [project.urls]
 Repository = "https://github.com/Prefetch-io/prefetch-scrapy"

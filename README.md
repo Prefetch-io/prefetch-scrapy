@@ -48,3 +48,7 @@ You can also configure `DOWNLOADER_MIDDLEWARES` in your project settings. Use `m
 ## Tests
 
 Run `python -m unittest discover -s tests` to test against a loopback server without a real key.
+
+## License
+
+[MIT](LICENSE)
